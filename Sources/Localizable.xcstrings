@@ -158,8 +158,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "无法展示%@"
+            "state" : "machine_translated",
+            "value" : "无法在访达中显示%@"
           }
         }
       }
@@ -188,8 +188,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "translated",
-            "value" : "更新状态失败"
+            "state" : "machine_translated",
+            "value" : "更新视图状态失败"
           }
         }
       }
